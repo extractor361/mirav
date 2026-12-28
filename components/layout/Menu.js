@@ -25,7 +25,7 @@ export default function Menu() {
         <Link href="#">Teorija</Link>
         <ul>
           <li><Link href="/raspored">Program teorijske obuke</Link></li>
-          <li><Link href="/test">Teorijski test</Link></li>
+          <li><Link href="https://mirav-auto-skola.vercel.app/">Testovi online</Link></li>
         </ul>
       </li>
 

@@ -40,7 +40,7 @@ export default function Slogan() {
                                     />
                                 </a>
                                 <div style={{ marginTop: "15px" }}>
-                                    <a href="/test" className="btn-one">
+                                    <a href="https://mirav-auto-skola.vercel.app/" className="btn-one">
                                         Započni test
                                     </a>
                                 </div>
