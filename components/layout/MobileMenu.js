@@ -19,16 +19,25 @@ export default function MobileMenu({ isSidebar, handleMobileMenu, handleSidebar 
   return (
     <>
       <div className="mobile-nav__wrapper">
-        <div className="mobile-nav__overlay mobile-nav__toggler" onClick={handleMobileMenu}></div>
+        <div
+          className="mobile-nav__overlay mobile-nav__toggler"
+          onClick={handleMobileMenu}
+        ></div>
 
         <div className="mobile-nav__content">
-          <span className="mobile-nav__close mobile-nav__toggler" onClick={handleMobileMenu}>
+          <span
+            className="mobile-nav__close mobile-nav__toggler"
+            onClick={handleMobileMenu}
+          >
             <i className="fa fa-times-circle"></i>
           </span>
 
           <div className="logo-box">
             <Link href="/" aria-label="logo image">
-              <img src="../assets/images/resources/Logo slova - main plavi.png" alt="Logo" />
+              <img
+                src="../assets/images/resources/Logo slova - main plavi.png"
+                alt="Logo"
+              />
             </Link>
           </div>
 
@@ -45,33 +54,54 @@ export default function MobileMenu({ isSidebar, handleMobileMenu, handleSidebar 
             <ul className="main-menu__list">
 
               {/* Naslovna */}
-              <li><Link href="/" onClick={handleMobileMenu}>Naslovna</Link></li>
+              <li>
+                <Link href="/" onClick={handleMobileMenu}>
+                  Naslovna
+                </Link>
+              </li>
 
               {/* O nama */}
-              <li className={isActive.key === "onama" ? "dropdown current" : "dropdown"}>
+              <li
+                className={
+                  isActive.key === "onama"
+                    ? "dropdown current"
+                    : "dropdown"
+                }
+              >
                 <Link
                   href="#"
                   onClick={(e) => {
-                    e.preventDefault();
-                    handleToggle("onama");
+                    e.preventDefault()
+                    handleToggle("onama")
                   }}
                 >
                   O nama
                 </Link>
-                <ul style={{ display: isActive.key === "onama" ? "block" : "none" }}>
+
+                <ul
+                  style={{
+                    display: isActive.key === "onama" ? "block" : "none",
+                  }}
+                >
                   <li>
                     <Link href="/o-nama" onClick={handleMobileMenu}>
                       O nama
                     </Link>
                   </li>
+
                   <li>
                     <Link href="/tim" onClick={handleMobileMenu}>
                       Tim
                     </Link>
                   </li>
                 </ul>
+
                 <span
-                  className={isActive.key === "onama" ? "dropdown-btn open" : "dropdown-btn"}
+                  className={
+                    isActive.key === "onama"
+                      ? "dropdown-btn open"
+                      : "dropdown-btn"
+                  }
                   onClick={() => handleToggle("onama")}
                   role="button"
                   tabIndex={0}
@@ -81,51 +111,57 @@ export default function MobileMenu({ isSidebar, handleMobileMenu, handleSidebar 
               </li>
 
               {/* B Kategorija */}
-              <li><Link href="/b-kategorija" onClick={handleMobileMenu}>B Kategorija</Link></li>
+              <li>
+                <Link href="/b-kategorija" onClick={handleMobileMenu}>
+                  B Kategorija
+                </Link>
+              </li>
 
-              {/* Program teorijske obuke dropdown */}
-              <li className={isActive.key === "program" ? "dropdown current" : "dropdown"}>
+              {/* Teorijska obuka */}
+              <li>
+                <Link href="/raspored" onClick={handleMobileMenu}>
+                  Teorijska obuka
+                </Link>
+              </li>
+
+              {/* Online Testovi */}
+              <li>
                 <Link
-                  href="#"
-                  onClick={(e) => {
-                    e.preventDefault();
-                    handleToggle("program");
-                  }}
+                  href="https://mirav-auto-skola.vercel.app/"
+                  onClick={handleMobileMenu}
                 >
-                  Teorijska obuka                </Link>
-                <ul style={{ display: isActive.key === "program" ? "block" : "none" }}>
-                  <li>
-                    <Link href="/raspored" onClick={handleMobileMenu}>
-                  Program teorijske obuke
-                    </Link>
-                  </li>
-                  <li>
-                    <Link href="/test" onClick={handleMobileMenu}>
-                      Teorijski test
-                    </Link>
-                  </li>
-                </ul>
-                <span
-                  className={isActive.key === "program" ? "dropdown-btn open" : "dropdown-btn"}
-                  onClick={() => handleToggle("program")}
-                  role="button"
-                  tabIndex={0}
-                >
-                  <span className="fa fa-angle-down" />
-                </span>
+                  Online Testovi
+                </Link>
               </li>
 
               {/* Cjenovnik */}
-              <li><Link href="/cjenovnik" onClick={handleMobileMenu}>Cjenovnik</Link></li>
+              <li>
+                <Link href="/cjenovnik" onClick={handleMobileMenu}>
+                  Cjenovnik
+                </Link>
+              </li>
 
               {/* Blog */}
-              <li><Link href="/blog" onClick={handleMobileMenu}>Blog</Link></li>
+              <li>
+                <Link href="/blog" onClick={handleMobileMenu}>
+                  Blog
+                </Link>
+              </li>
 
               {/* Galerija */}
-              <li><Link href="/galerija" onClick={handleMobileMenu}>Galerija</Link></li>
+              <li>
+                <Link href="/galerija" onClick={handleMobileMenu}>
+                  Galerija
+                </Link>
+              </li>
 
               {/* Kontakt */}
-              <li><Link href="/kontakt" onClick={handleMobileMenu}>Kontakt</Link></li>
+              <li>
+                <Link href="/kontakt" onClick={handleMobileMenu}>
+                  Kontakt
+                </Link>
+              </li>
+
             </ul>
           </div>
         </div>

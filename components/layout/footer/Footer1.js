@@ -141,8 +141,8 @@ export default function Footer1() {
                                                     </Link>
                                                 </li>
                                                 <li>
-                                                    <Link href="/test">
-                                                        Teorijski test
+                                                    <Link href="https://mirav-auto-skola.vercel.app/">
+                                                        Online testovi
                                                         <i className="icon-next"></i>
                                                     </Link>
                                                 </li>
